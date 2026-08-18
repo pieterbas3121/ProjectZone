@@ -1,0 +1,73 @@
+### macOS
+# General
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+### Xcode
+# User settings and build products
+.xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Build products
+build/
+.build/
+DerivedData/
+*.xcarchive
+
+# Workspaces / Schemes
+*.xcworkspace/xcuserdata/
+xcuserdata/
+
+### Swift Package Manager
+/.build/
+.swiftpm/
+Packages/
+
+### CocoaPods
+Pods/
+Podfile.lock
+
+### Carthage
+Carthage/Build/
+
+### Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+### Xcode Server
+integration/DerivedData/
+
+### Provisioning and keys (local only)
+*.p12
+*.mobileprovision
+*.cer
+*.key
+
+### Editor settings
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+### Archive / temporary
+*.tmp
+*.temp
+
+# Ignore user secrets
+.env
+.env.*
+
+# Ignore macOS resource forks
+Icon\r
