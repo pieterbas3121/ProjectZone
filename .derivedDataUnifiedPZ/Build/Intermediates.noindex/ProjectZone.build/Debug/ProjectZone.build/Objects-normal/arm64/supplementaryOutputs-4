@@ -1,0 +1,23 @@
+{
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Models/ExportData.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ArchiveView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ContactMomentenView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedPZ/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.swiftdeps"
+  }
+}

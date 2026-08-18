@@ -1,0 +1,56 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/OnboardingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Welkom bij ProjectZone",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kies waar je projectdocumenten worden opgeslagen",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geselecteerde locatie:",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kies Map",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wijzig Map",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ga verder",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 87
+        }
+      }
+    ]
+  },
+  "version": 1
+}

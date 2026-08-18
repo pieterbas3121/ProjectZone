@@ -1,0 +1,72 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/NewProjectSheet.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Fout",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuw Project",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Projectnaam",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kies Project Icoon",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wijzig Icoon",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Maak aan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 84
+        }
+      }
+    ]
+  },
+  "version": 1
+}

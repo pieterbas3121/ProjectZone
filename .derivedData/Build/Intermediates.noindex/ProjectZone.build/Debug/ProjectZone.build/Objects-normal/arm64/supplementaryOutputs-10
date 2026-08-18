@@ -1,0 +1,23 @@
+{
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/ProjectZoneApp.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/TodosView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.dia",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.swiftdeps"
+  }
+}

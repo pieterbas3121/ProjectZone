@@ -1,0 +1,232 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ProjectMomentenView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Export Geslaagd!",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Calendar import fout",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zoekt events waarvan de notes token 'sticky=<tag>' bevatten. Zet de tag bij het project in 'Bewerk Project'.",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Exporteer alle projectmomenten naar een .ics bestand dat je kunt importeren in Outlook, Apple Calendar, of Google Calendar",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuw projectmoment toevoegen",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Importeren...",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Importeer uit Apple Calendar",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Exporteer naar Outlook",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Het .ics bestand is succesvol opgeslagen. Je kunt het nu importeren in Outlook, Apple Calendar of Google Calendar.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 129
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen projectmomenten",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 152
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voeg belangrijke momenten toe om het project te bewaken",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "•",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 335
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuw Projectmoment",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 491
+        }
+      },
+      {
+        "comment": "",
+        "key": "Titel",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 495
+        }
+      },
+      {
+        "comment": "",
+        "key": "Type",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 497
+        }
+      },
+      {
+        "comment": "",
+        "key": "Datum",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 507
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notities",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 509
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 515
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voeg toe",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 520
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bewerk Projectmoment",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 563
+        }
+      },
+      {
+        "comment": "",
+        "key": "Titel",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 567
+        }
+      },
+      {
+        "comment": "",
+        "key": "Type",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 569
+        }
+      },
+      {
+        "comment": "",
+        "key": "Datum",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 579
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notities",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 581
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 587
+        }
+      },
+      {
+        "comment": "",
+        "key": "Opslaan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 592
+        }
+      }
+    ]
+  },
+  "version": 1
+}

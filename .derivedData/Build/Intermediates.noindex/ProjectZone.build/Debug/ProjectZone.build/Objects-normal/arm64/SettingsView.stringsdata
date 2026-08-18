@@ -1,0 +1,168 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/SettingsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Locatie wijzigen?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fout",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Instellingen",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Projecten Opslaglocatie",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Let op: Alle bestaande projecten en documenten worden automatisch verplaatst naar de nieuwe locatie.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Huidige locatie:",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open in Finder",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wijzig Locatie...",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lokale Data Locatie",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "Projecten worden ook lokaal opgeslagen voor offline toegang.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 132
+        }
+      },
+      {
+        "comment": "",
+        "key": "Locatie: /Users/Shared/ProjectZone",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "Belangrijk",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 152
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Projectbestanden worden opgeslagen in de gekozen locatie",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 157
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Bij het wijzigen van de locatie worden alle bestanden automatisch gekopieerd",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Zorg dat je lees- en schrijftoegang hebt tot beide locaties",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Oude bestanden blijven behouden als backup",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wijzig en Verplaats",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "Weet je zeker dat je de opslaglocatie wilt wijzigen naar:\n\n%@\n\nAlle %lld project(en) en %lld document(en) worden automatisch verplaatst naar de nieuwe locatie.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 216
+        }
+      }
+    ]
+  },
+  "version": 1
+}

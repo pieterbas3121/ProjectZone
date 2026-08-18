@@ -1,0 +1,96 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ImportReviewView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Geïmporteerd uit Outlook",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld item(s) wachten op goedkeuring",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen items om te beoordelen",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle geïmporteerde items zijn verwerkt",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 119
+        }
+      },
+      {
+        "comment": "",
+        "key": "(%lld)",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Accordeer",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "Afwijzen",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 283
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uit email: %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 335
+        }
+      },
+      {
+        "comment": "",
+        "key": "Van: %@",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 329
+        }
+      },
+      {
+        "comment": "",
+        "key": "Accordeer",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 348
+        }
+      },
+      {
+        "comment": "",
+        "key": "Afwijzen",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 359
+        }
+      }
+    ]
+  },
+  "version": 1
+}

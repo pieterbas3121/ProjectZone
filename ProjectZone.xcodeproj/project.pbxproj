@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		90A1B2C3D4E5F60708090A0D /* ProjectZoneCore in Frameworks */ = {isa = PBXBuildFile; productRef = 90A1B2C3D4E5F60708090A0C /* ProjectZoneCore */; };
+		91A1B2C3D4E5F60708090B0D /* ProjectZoneCore in Frameworks (StickyNotes) */ = {isa = PBXBuildFile; productRef = 90A1B2C3D4E5F60708090A0C /* ProjectZoneCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8567D8192EA11B290066CC50 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,12 +32,18 @@
 		8567D80B2EA11B270066CC50 /* ProjectZone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjectZone.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8567D8182EA11B290066CC50 /* ProjectZoneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProjectZoneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8567D8222EA11B290066CC50 /* ProjectZoneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProjectZoneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91A1B2C3D4E5F60708090B0B /* StickyNotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StickyNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8567D80D2EA11B270066CC50 /* ProjectZone */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ProjectZone;
+			sourceTree = "<group>";
+		};
+		91A1B2C3D4E5F60708090B10 /* StickyNotes */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StickyNotes/StickyNotes;
 			sourceTree = "<group>";
 		};
 		8567D81B2EA11B290066CC50 /* ProjectZoneTests */ = {
@@ -52,6 +63,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				90A1B2C3D4E5F60708090A0D /* ProjectZoneCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91A1B2C3D4E5F60708090B21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91A1B2C3D4E5F60708090B0D /* ProjectZoneCore in Frameworks (StickyNotes) */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,6 +96,7 @@
 			isa = PBXGroup;
 			children = (
 				8567D80D2EA11B270066CC50 /* ProjectZone */,
+				91A1B2C3D4E5F60708090B10 /* StickyNotes */,
 				8567D81B2EA11B290066CC50 /* ProjectZoneTests */,
 				8567D8252EA11B290066CC50 /* ProjectZoneUITests */,
 				8567D80C2EA11B270066CC50 /* Products */,
@@ -86,6 +107,7 @@
 			isa = PBXGroup;
 			children = (
 				8567D80B2EA11B270066CC50 /* ProjectZone.app */,
+				91A1B2C3D4E5F60708090B0B /* StickyNotes.app */,
 				8567D8182EA11B290066CC50 /* ProjectZoneTests.xctest */,
 				8567D8222EA11B290066CC50 /* ProjectZoneUITests.xctest */,
 			);
@@ -112,9 +134,33 @@
 			);
 			name = ProjectZone;
 			packageProductDependencies = (
+				90A1B2C3D4E5F60708090A0C /* ProjectZoneCore */,
 			);
 			productName = ProjectZone;
 			productReference = 8567D80B2EA11B270066CC50 /* ProjectZone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		91A1B2C3D4E5F60708090B30 /* StickyNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91A1B2C3D4E5F60708090B3C /* Build configuration list for PBXNativeTarget "StickyNotes" */;
+			buildPhases = (
+				91A1B2C3D4E5F60708090B20 /* Sources */,
+				91A1B2C3D4E5F60708090B21 /* Frameworks */,
+				91A1B2C3D4E5F60708090B22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				91A1B2C3D4E5F60708090B10 /* StickyNotes */,
+			);
+			name = StickyNotes;
+			packageProductDependencies = (
+				90A1B2C3D4E5F60708090A0C /* ProjectZoneCore */,
+			);
+			productName = StickyNotes;
+			productReference = 91A1B2C3D4E5F60708090B0B /* StickyNotes.app */;
 			productType = "com.apple.product-type.application";
 		};
 		8567D8172EA11B290066CC50 /* ProjectZoneTests */ = {
@@ -171,10 +217,13 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					8567D80A2EA11B270066CC50 = {
 						CreatedOnToolsVersion = 26.0;
+					};
+					91A1B2C3D4E5F60708090B30 = {
+						CreatedOnToolsVersion = 26.4;
 					};
 					8567D8172EA11B290066CC50 = {
 						CreatedOnToolsVersion = 26.0;
@@ -195,12 +244,16 @@
 			);
 			mainGroup = 8567D8022EA11B270066CC50;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				90A1B2C3D4E5F60708090A0B /* XCLocalSwiftPackageReference "Shared/ProjectZoneCore" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8567D80C2EA11B270066CC50 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				8567D80A2EA11B270066CC50 /* ProjectZone */,
+				91A1B2C3D4E5F60708090B30 /* StickyNotes */,
 				8567D8172EA11B290066CC50 /* ProjectZoneTests */,
 				8567D8212EA11B290066CC50 /* ProjectZoneUITests */,
 			);
@@ -229,6 +282,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		91A1B2C3D4E5F60708090B22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -247,6 +307,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		8567D81E2EA11B290066CC50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91A1B2C3D4E5F60708090B20 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -303,6 +370,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -328,6 +396,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -367,6 +436,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -385,6 +455,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -394,15 +465,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ProjectZone/ProjectZone.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=*]" = ProjectZone/ProjectZone.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "ProjectZone heeft toegang tot Outlook nodig om automatisch emails en bijlagen van uw projectcontacten op te halen.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -426,15 +501,18 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ProjectZone/ProjectZone.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "ProjectZone heeft toegang tot Outlook nodig om automatisch emails en bijlagen van uw projectcontacten op te halen.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -453,12 +531,85 @@
 			};
 			name = Release;
 		};
+		91A1B2C3D4E5F60708090B4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StickyNotes/StickyNotes/StickyNotes.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MT3F7JJKU5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "StickyNotes gebruikt je Agenda om projectmomenten te tonen die je koppelt via een tag in de event-notes (sticky=<tag>).";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DarkAlley.StickyNotes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		91A1B2C3D4E5F60708090B50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StickyNotes/StickyNotes/StickyNotes.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MT3F7JJKU5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "StickyNotes gebruikt je Agenda om projectmomenten te tonen die je koppelt via een tag in de event-notes (sticky=<tag>).";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DarkAlley.StickyNotes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 		8567D8302EA11B290066CC50 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -480,6 +631,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -500,6 +652,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
@@ -519,6 +672,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = MT3F7JJKU5;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
@@ -554,6 +708,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		91A1B2C3D4E5F60708090B3C /* Build configuration list for PBXNativeTarget "StickyNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91A1B2C3D4E5F60708090B4F /* Debug */,
+				91A1B2C3D4E5F60708090B50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		8567D82F2EA11B290066CC50 /* Build configuration list for PBXNativeTarget "ProjectZoneTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -573,6 +736,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		90A1B2C3D4E5F60708090A0B /* XCLocalSwiftPackageReference "Shared/ProjectZoneCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Shared/ProjectZoneCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		90A1B2C3D4E5F60708090A0C /* ProjectZoneCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 90A1B2C3D4E5F60708090A0B /* XCLocalSwiftPackageReference "Shared/ProjectZoneCore" */;
+			productName = ProjectZoneCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8567D8032EA11B270066CC50 /* Project object */;
 }

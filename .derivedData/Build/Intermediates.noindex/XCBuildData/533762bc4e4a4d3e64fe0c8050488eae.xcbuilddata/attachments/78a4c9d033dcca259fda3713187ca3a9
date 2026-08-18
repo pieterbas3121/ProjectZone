@@ -1,0 +1,259 @@
+{
+  "" : {
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZone-primary.dia",
+    "emit-module-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZone-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZone-primary-emit-module.dia",
+    "pch" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZone-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZone-primary.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/AppSettings.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/AppSettings~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/CalendarExporter.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/CalendarExporter~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/DataExportService.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataExportService~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/DataImportService.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DataImportService~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/OutlookIntegration.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OutlookIntegration~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/PendingImport+Outlook.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/PendingImport+Outlook~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/ProjectCalendarImportService.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectCalendarImportService~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/ProjectExporter.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectExporter~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Helpers/SampleData.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SampleData~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Models/ExportData.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ExportData~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/ProjectZoneApp.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneApp~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ArchiveView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ArchiveView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ContactMomentenView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactMomentenView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ContactsView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ContactsView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/DocumentsView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/DocumentsView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/EditProjectSheet.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/EditProjectSheet~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ImportReviewView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ImportReviewView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/NewProjectSheet.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/NewProjectSheet~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/OnboardingView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ProjectListView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectListView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ProjectMomentenView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectMomentenView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ProjectZoneView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/ProjectZoneView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/SettingsView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/TodosView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedData/Build/Intermediates.noindex/ProjectZone.build/Debug/ProjectZone.build/Objects-normal/arm64/TodosView~partial.swiftmodule"
+  }
+}

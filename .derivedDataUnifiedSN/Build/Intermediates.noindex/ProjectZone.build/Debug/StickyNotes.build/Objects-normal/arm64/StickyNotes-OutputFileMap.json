@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotes-primary.dia",
+    "emit-module-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotes-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotes-primary-emit-module.dia",
+    "pch" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotes-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotes-primary.swiftdeps"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/CalendarService.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/CalendarService~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/MenuBarView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/MenuBarView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/Models.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/NoteCardView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteCardView~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/NoteWindowController.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/NoteWindowController~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/ProjectStickyWindows.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/ProjectStickyWindows~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/StickyNotesApp.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/StickyNotesApp~partial.swiftmodule"
+  },
+  "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/TaskRowView.swift" : {
+    "const-values" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.swiftconstvalues",
+    "dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.d",
+    "diagnostics" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.dia",
+    "index-unit-output-path" : "/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.o",
+    "llvm-bc" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.bc",
+    "object" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.o",
+    "swift-dependencies" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView.swiftdeps",
+    "swiftmodule" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/.derivedDataUnifiedSN/Build/Intermediates.noindex/ProjectZone.build/Debug/StickyNotes.build/Objects-normal/arm64/TaskRowView~partial.swiftmodule"
+  }
+}

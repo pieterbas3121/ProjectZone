@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "projectzonecore",
+          "kind" : "fileSystem",
+          "location" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/Shared/ProjectZoneCore",
+          "name" : "ProjectZoneCore"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/Shared/ProjectZoneCore"
+        },
+        "subpath" : "projectzonecore"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

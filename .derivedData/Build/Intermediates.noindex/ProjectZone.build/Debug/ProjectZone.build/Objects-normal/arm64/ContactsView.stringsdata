@@ -1,0 +1,208 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ContactsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Nieuwe contactpersoon toevoegen",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen contactpersonen",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voeg contactpersonen toe om emails en documenten uit Outlook op te halen",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Contactpersoon verwijderen?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 211
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bewerk",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verwijder",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verwijder",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 213
+        }
+      },
+      {
+        "comment": "",
+        "key": "Weet je zeker dat je %@ wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 217
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuwe Contactpersoon",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "Foto toevoegen",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 262
+        }
+      },
+      {
+        "comment": "",
+        "key": "Volledige naam *",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email *",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 273
+        }
+      },
+      {
+        "comment": "",
+        "key": "Telefoon",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 274
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notities",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 283
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voeg toe",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 288
+        }
+      },
+      {
+        "comment": "",
+        "key": "Contactpersoon Bewerken",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 360
+        }
+      },
+      {
+        "comment": "",
+        "key": "Foto wijzigen",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 384
+        }
+      },
+      {
+        "comment": "",
+        "key": "Volledige naam *",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 394
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email *",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 395
+        }
+      },
+      {
+        "comment": "",
+        "key": "Telefoon",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 396
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notities",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 397
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annuleer",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 405
+        }
+      },
+      {
+        "comment": "",
+        "key": "Opslaan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 410
+        }
+      }
+    ]
+  },
+  "version": 1
+}

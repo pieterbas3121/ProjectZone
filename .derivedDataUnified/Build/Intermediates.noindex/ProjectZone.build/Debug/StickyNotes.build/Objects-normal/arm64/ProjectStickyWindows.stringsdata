@@ -1,0 +1,24 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/ProjectStickyWindows.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Nieuwe taak...",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen taken",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 117
+        }
+      }
+    ]
+  },
+  "version": 1
+}

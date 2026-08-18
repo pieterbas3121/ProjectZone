@@ -1,0 +1,96 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/ProjectZone/Views/ArchiveView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Archief",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sluiten",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gearchiveerde projecten verschijnen hier",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen gearchiveerde projecten",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bewerken",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Herstellen",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Definitief verwijderen",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gearchiveerd",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 184
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 203
+        }
+      }
+    ]
+  },
+  "version": 1
+}

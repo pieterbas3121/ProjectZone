@@ -1,0 +1,32 @@
+{
+  "source": "/Users/pieterbasdonkersteeg/Documents/Swift Projects/ProjectZone/StickyNotes/StickyNotes/TaskRowView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Prioriteit",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verwijder taak",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 97
+        }
+      }
+    ]
+  },
+  "version": 1
+}

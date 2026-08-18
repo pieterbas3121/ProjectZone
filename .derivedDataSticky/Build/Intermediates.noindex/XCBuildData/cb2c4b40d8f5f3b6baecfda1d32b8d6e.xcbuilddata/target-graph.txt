@@ -1,0 +1,6 @@
+Target dependency graph (3 targets)
+Target 'StickyNotes' in project 'StickyNotes'
+➜ Explicit dependency on target 'ProjectZoneCore' in project 'ProjectZoneCore'
+Target 'ProjectZoneCore' in project 'ProjectZoneCore'
+➜ Explicit dependency on target 'ProjectZoneCore' in project 'ProjectZoneCore'
+Target 'ProjectZoneCore' in project 'ProjectZoneCore' (no dependencies)
